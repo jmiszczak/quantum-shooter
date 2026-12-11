@@ -68,7 +68,7 @@ function love.update(dt)
   end
 
   -- shoot quantum EPR beams
-  if isAlive and love.keyboard.isDown('x') and canShoot then
+  if isAlive and love.keyboard.isDown('q') and canShoot then
     newQuant = { x = player.x, y = player.y, img = quantImg }
     table.insert(quants, newQuant)
     canShoot = false

@@ -56,7 +56,8 @@ measured at the same time.
 ## Requirements
 
 In order to run the game you need to install [LÖVE](love2d.org/) framework. The
-game was tested under Ubuntu 20.04.3 LTS with LÖVE 11.3.
+game was tested under Ubuntu 20.04.3 LTS with LÖVE 11.3 and Manjaro with LÖVE
+11.5.
 
 ## Credits
 

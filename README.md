@@ -1,7 +1,7 @@
 # quantum-shooter
 
 Simple shooter game writtern in [Lua](https://www.lua.org/) and
-[LÖVE](love2d.org/)  framework with Einstein-Podolsky-Rosen bullets/pairs.
+[LÖVE](love2d.org/) framework with Einstein-Podolsky-Rosen bullets/pairs.
 
 ## How to run?
 
@@ -21,19 +21,22 @@ which is free to read.
 ## Description
 
 The game is build around the simple shooting game, with a sligth extension of a
-player having an ability to use EPR pairs to propagate bullets. Basic controls
-inclide
+player having an ability to use EPR pairs to propagate bullets. EPR pair after
+thea measurement can resul in **two** bullets (|1> measured at both ends), or in 
+**zero** bullets (|0> measured at both ends).
 
-* `SPACE` - shoot a standard bullet
-* `X` - shoot a quantum bullet (a quant)
-* `M` - measure quantum bullets (quants) to get classical bullets
+Basic controls inclide
+
+- `SPACE` - shoot a standard bullet
+- `Q` - shoot a quantum bullet (a quant)
+- `M` - measure quantum bullets (quants) to get classical bullets
 
 A player can choose to shoot with classical bullets, which direcly hit the
 enemies, or quantum bullets. Quantum bullets have to be *measures* and can
 result in the appearance of two classical bullet or none of them. It up to you
 if you decide to play with classical bullets or with quantum. 
 
-Additionally, the plateyer can
+Additionally, the player can
 * `R` restart the game after getting hit by the enemy
 * `ESC` - quit the game.
 
